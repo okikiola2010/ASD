@@ -50,12 +50,4 @@
 // Console.WriteLine(shortBread);
 
      //// logical operators
-// int a = 10;
-// int b = 30;
-// bool res = a > 5 && a < 30 && a > b; 
-// Console.WriteLine(res);
-
-int a = 10;
-int b = 30;
-bool res = !(a < 5 || a > 30 || a > b); 
-Console.WriteLine(res);
+// int a = 10;hjkl;
