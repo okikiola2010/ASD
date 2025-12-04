@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "arithe metic operators/1.0.0": {
+        "runtime": {
+          "arithe metic operators.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "arithe metic operators/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

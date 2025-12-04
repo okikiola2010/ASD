@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\arithe metic operators\bin\Debug\net8.0\arithe metic operators.exe
+C:\Users\USER\Desktop\arithe metic operators\bin\Debug\net8.0\arithe metic operators.deps.json
+C:\Users\USER\Desktop\arithe metic operators\bin\Debug\net8.0\arithe metic operators.runtimeconfig.json
+C:\Users\USER\Desktop\arithe metic operators\bin\Debug\net8.0\arithe metic operators.dll
+C:\Users\USER\Desktop\arithe metic operators\bin\Debug\net8.0\arithe metic operators.pdb
+C:\Users\USER\Desktop\arithe metic operators\obj\Debug\net8.0\arithe metic operators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\arithe metic operators\obj\Debug\net8.0\arithe metic operators.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\arithe metic operators\obj\Debug\net8.0\arithe metic operators.AssemblyInfo.cs
+C:\Users\USER\Desktop\arithe metic operators\obj\Debug\net8.0\arithe metic operators.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\arithe metic operators\obj\Debug\net8.0\arithe metic operators.dll
+C:\Users\USER\Desktop\arithe metic operators\obj\Debug\net8.0\refint\arithe metic operators.dll
+C:\Users\USER\Desktop\arithe metic operators\obj\Debug\net8.0\arithe metic operators.pdb
+C:\Users\USER\Desktop\arithe metic operators\obj\Debug\net8.0\arithe metic operators.genruntimeconfig.cache
+C:\Users\USER\Desktop\arithe metic operators\obj\Debug\net8.0\ref\arithe metic operators.dll
